@@ -1,5 +1,7 @@
 # Welcome to  USPAS 2024 Control Room Accelerator Physics
 
+Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fjoin.slack.com%2Ft%2Fuspas24controlroomap%2Fshared_invite%2Fzt-2bhmzscdc-C4bDv5wULGMjaW9lKm2IOA&data=05%7C02%7Czhukovap%40ornl.gov%7C8c2732865cb047c90ea708dc1ebd4442%7Cdb3dbd434c4b45449f8a0553f9f5f25e%7C1%7C0%7C638419045461287249%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=Im88cDgWkCsrCMBM%2FnMkzu03Nn1YGFJrPiqXuVBNVTM%3D&reserved=0)
+
 
 
 ## Monday
@@ -7,7 +9,7 @@
 
 
 
-[CA clients]()
+
 ### Homework for Monday
 
 
