@@ -10,7 +10,7 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 
 
 
-### Homework for Monday
+### Homework 
 
 
 
