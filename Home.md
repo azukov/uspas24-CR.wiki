@@ -12,7 +12,6 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 [VM Setup](https://drive.google.com/file/d/1z1JQH59izOQj2zFshkv6d5EXOpTIsH3C/view?usp=sharing)
 
 
-### Homework 
 [Homework](https://drive.google.com/file/d/1N-tKyuTxZ3Zzi930WMTKlvby7pM026do/view?usp=sharing)
 
 
