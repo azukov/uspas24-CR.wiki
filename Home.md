@@ -5,7 +5,7 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 
 
 ## Monday
-[Introduction]()
+[VM Setup](https://drive.google.com/file/d/1z1JQH59izOQj2zFshkv6d5EXOpTIsH3C/view?usp=sharing)
 
 
 
