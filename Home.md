@@ -17,5 +17,5 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 
 ## Tuesday
 
-
+[Transverse 1-2](https://drive.google.com/file/d/1i2IRRT8w1EveEOvbsYJPB0e0YL_k_TO0/view?usp=sharing)
 
