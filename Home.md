@@ -25,6 +25,8 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 
 [Library](https://drive.google.com/file/d/1R8HYEuai3rzBPZsDIAIarSA4rH5VrRoj/view?usp=sharing)
 
+[Optimization Package](https://drive.google.com/file/d/1RO-YIqg1XXDeBN9VthPyAcwNCYGz7MsI/view?usp=sharing)
+
 [Full XML example](https://drive.google.com/file/d/190kBo2qGFw6fe2znRs3nospk288QEV33/view?usp=sharing) 
 
 [Homework](https://drive.google.com/file/d/1m3-vxYZPRzMMdbiDHrYxOaQDVNHXo6_E/view?usp=sharing)
