@@ -17,12 +17,14 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 
 ## Tuesday
 
+[PyORBIT intro](https://drive.google.com/file/d/1EZuZ6QcTC9DvZyoethP-wv7zCn4wLEP1/view?usp=sharing)
+
 [Transverse 1-2](https://drive.google.com/file/d/1i2IRRT8w1EveEOvbsYJPB0e0YL_k_TO0/view?usp=sharing)
 
-[Transverse 3](https://drive.google.com/file/d/1u_IqqLvaZy9BW3qaOvWBHdA2Z2eGeqsw/view?usp=sharing)
+[Transverse 3](https://drive.google.com/file/d/1Q5m0AVq5psJtUJ4EhZ0FaA41xeQnr7V6/view?usp=sharing)
 
-[Library](https://drive.google.com/file/d/1jmfBAfGAmIjkCh9QFU-TtWLgX8tHBtl9/view?usp=sharing)
+[Library](https://drive.google.com/file/d/1R8HYEuai3rzBPZsDIAIarSA4rH5VrRoj/view?usp=sharing)
 
-[Full XML example](https://drive.google.com/file/d/1mrZSnwOWgb-XvBV2k6-OzGwXneyKDQ7q/view?usp=sharing) 
+[Full XML example](https://drive.google.com/file/d/190kBo2qGFw6fe2znRs3nospk288QEV33/view?usp=sharing) 
 
-[Homework](https://drive.google.com/file/d/1-vqu__OlE9uShRMZN6A21u9K4Q2QDc_j/view?usp=sharing)
+[Homework](https://drive.google.com/file/d/1m3-vxYZPRzMMdbiDHrYxOaQDVNHXo6_E/view?usp=sharing)
