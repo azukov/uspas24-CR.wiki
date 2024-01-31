@@ -30,3 +30,6 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 [Full XML example](https://drive.google.com/file/d/190kBo2qGFw6fe2znRs3nospk288QEV33/view?usp=sharing) 
 
 [Homework](https://drive.google.com/file/d/1m3-vxYZPRzMMdbiDHrYxOaQDVNHXo6_E/view?usp=sharing)
+
+## Wednesday
+[Longitudinal 1-2](https://drive.google.com/file/d/1YR02CYIr_TuatJr7dduRr_Vb5Nsd_kce/view?usp=sharing)
