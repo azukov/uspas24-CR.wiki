@@ -35,3 +35,5 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 [Longitudinal 1-2](https://drive.google.com/file/d/1YR02CYIr_TuatJr7dduRr_Vb5Nsd_kce/view?usp=sharing)
 
 [Longitudinal 3-4](https://drive.google.com/file/d/1XqWVNHTZZdtI6SNj6XwqM6WrJH7j9Pr8/view?usp=sharing)
+
+[Longitudinal 5-6](https://drive.google.com/file/d/1cwOBlGUyc-b9YHiRJHWiWMtUdi_PpOTZ/view?usp=sharing)
