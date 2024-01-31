@@ -39,3 +39,5 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 [Longitudinal 5-6](https://drive.google.com/file/d/1cwOBlGUyc-b9YHiRJHWiWMtUdi_PpOTZ/view?usp=sharing)
 
 [Exercise](https://drive.google.com/file/d/1gvMdd1GdJdiyl4d6FqfAgPUoaCkxFyQ3/view?usp=sharing)
+
+[Homework](https://drive.google.com/file/d/1XY1F9sxraxhYsq2jQ0deYwnSKTWYuOGG/view?usp=sharing)
