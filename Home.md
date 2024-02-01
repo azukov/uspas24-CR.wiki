@@ -41,3 +41,17 @@ Feel free to ask questions on [SLACK Channel](https://gcc02.safelinks.protection
 [Exercise](https://drive.google.com/file/d/1gvMdd1GdJdiyl4d6FqfAgPUoaCkxFyQ3/view?usp=sharing)
 
 [Homework](https://drive.google.com/file/d/1XY1F9sxraxhYsq2jQ0deYwnSKTWYuOGG/view?usp=sharing)
+
+## Thursday
+[Longitudinal 7](https://drive.google.com/file/d/1wafizZGd5HwVuue9lBsHbPiyUVk-59xd/view?usp=sharing)
+
+## Final Projects
+[Group assignment](https://drive.google.com/file/d/1rv223OfNSwpoWmdU-raVQoLTl3Kgjz6A/view?usp=sharing)
+
+[Transverse Twiss](https://drive.google.com/file/d/1bDdPVCXIQmgK1gnyRW0r6lILCceXtAzF/view?usp=sharing)
+
+[Longitudinal Twiss](https://drive.google.com/file/d/1Ss1TyftXPYLV8iaIAdf9d8Sf6V-8_q7k/view?usp=sharing)
+
+[Energy Restoration](https://drive.google.com/file/d/1r7ZnW4236ljXv7UZAOdlrssVLrkIg2JT/view?usp=sharing)
+
+[Orbit Correction](https://drive.google.com/file/d/1FGOAoITe0kLF5Ei_M5HgjXhPwa2GuBx0/view?usp=sharing)
